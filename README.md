@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**mk-hayath/mk-hayath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## I'm Hayath
 
-Here are some ideas to get you started:
+🎓 1st year Engineering student
+💻 Passionate about Coding & Technology  
+🌱 Currently learning Python, Git & Web Development  
+📚 Interested in AI, Islamic Content & Creative Projects  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+- Python
+- Maths 
+---
+
+## 📌 Current Goals
+- Improve coding skills
+- Build useful projects
+- Learn modern web development
+- Contribute to open source
+- Solving Problems 
+
+---
+
+## ⚡ Fun Fact
+“Go ahead of the flow.”
+
+---
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/mk-hayath 
